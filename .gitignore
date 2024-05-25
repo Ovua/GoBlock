@@ -11,3 +11,6 @@ BlockSites.dmg
 *.dll
 *.test
 *.log
+
+# Eccezione per blocksites
+!blocksites
