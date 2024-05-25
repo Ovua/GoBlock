@@ -1,6 +1,6 @@
 # BlockSites
 
-BlockSites is a macOS application that allows you to block and unblock websites by modifying your system's hosts file.
+GoBlock is a macOS application that allows you to block and unblock websites by modifying your system's hosts file.
 **Note:** This is a prototype and my first project using Go, so there may be some rough edges.
 
 ## Requirements
@@ -9,6 +9,11 @@ BlockSites is a macOS application that allows you to block and unblock websites 
 - Go 1.16 or later (only for building from source)
 
 ## Installation
+
+### Download BlockSites
+
+[Download BlockSites.dmg](https://filebin.net/vd6hbj2qitwynttx/GoBlock.dmg)
+
 
 ### Using the DMG File
 
