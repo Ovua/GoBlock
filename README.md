@@ -1,4 +1,4 @@
-# BlockSites
+# GoBlock
 
 GoBlock is a macOS application that allows you to block and unblock websites by modifying your system's hosts file.
 **Note:** This is a prototype and my first project using Go, so there may be some rough edges.
@@ -10,16 +10,16 @@ GoBlock is a macOS application that allows you to block and unblock websites by 
 
 ## Installation
 
-### Download BlockSites
+### Download GoBlock
 
-[Download BlockSites.dmg](https://filebin.net/vd6hbj2qitwynttx/GoBlock.dmg)
+[Download GoBlock.dmg](https://filebin.net/vd6hbj2qitwynttx/GoBlock.dmg)
 
 
 ### Using the DMG File
 
-1. Download the `Blocksites.dmg` file from the repository.
+1. Download the `GoBlock.dmg` file from the repository.
 2. Mount the disk image.
-3. Run the `BlockSites` application.
+3. Run the `GoBlock` application.
 
 ### Building from Source
 
@@ -28,18 +28,18 @@ GoBlock is a macOS application that allows you to block and unblock websites by 
 3. Build the application:
 
     ```sh
-    go build -o blocksites main.go
+    go build -o GoBlock main.go
     ```
 
 4. Run the application:
 
     ```sh
-    ./blocksites
+    ./GoBlock
     ```
 
 ## Usage
 
-1. Run the `BlockSites` application.
+1. Run the `GoBlock` application.
 2. Enter the website you want to block in the text field and press the `Block` button.
 3. To unblock a website, select it from the list and press the `Unblock` button.
 
