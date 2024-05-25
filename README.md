@@ -17,7 +17,7 @@ GoBlock is a macOS application that allows you to block and unblock websites by 
 
 ### Using the DMG File
 
-1. Download the `GoBlock.dmg` file from the repository.
+1. Download the `GoBlock.dmg`.
 2. Mount the disk image.
 3. Run the `GoBlock` application.
 
