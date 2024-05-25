@@ -1,0 +1,13 @@
+# Eseguibili
+blocksites
+
+# Directory di build
+/build/
+
+# Altri file di build o temporanei
+*.exe
+*.out
+*.so
+*.dll
+*.test
+*.log
