@@ -1,2 +1,2 @@
 #!/bin/bash
-cp -R TuoSoftware.app /Applications
+cp -R blocksites.app /Applications
